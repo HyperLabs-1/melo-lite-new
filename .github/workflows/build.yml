@@ -24,5 +24,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: MeloLite-APK
-          path: androidApp/build/outputs/apk/**/*.apk
+          name: MeloLite-Universal-APK
+          path: androidApp/build/outputs/apk/release/*-universal-release.apk
