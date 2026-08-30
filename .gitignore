@@ -28,7 +28,6 @@ lastfm-empty/build/
 
 # Gradle
 .gradle/
-gradle/wrapper/gradle-wrapper.jar
 
 # Kotlin Multiplatform
 /.kotlin
